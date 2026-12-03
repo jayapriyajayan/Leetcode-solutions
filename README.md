@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 9 | 1 | 0 |
+| 12 | 11 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 10 |
+| 3 days | 6 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,34 +25,36 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 1 |
 | 2026-11-28 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 80% |
-| Math | 3 | 30% |
-| Two Pointers | 3 | 30% |
-| Binary Search | 1 | 10% |
-| Bit Manipulation | 1 | 10% |
-| Hash Table | 1 | 10% |
-| Linked List | 1 | 10% |
-| Recursion | 1 | 10% |
-| Sorting | 1 | 10% |
-| String | 1 | 10% |
+| Array | 10 | 83% |
+| Math | 4 | 33% |
+| Hash Table | 3 | 25% |
+| Sorting | 3 | 25% |
+| Two Pointers | 3 | 25% |
+| Binary Search | 2 | 17% |
+| Bit Manipulation | 2 | 17% |
+| Linked List | 1 | 8% |
+| Recursion | 1 | 8% |
+| String | 1 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [Hash Table](Topics/hash-table/) | 1 |
+| [Array](Topics/array/) | 10 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Hash Table](Topics/hash-table/) | 3 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 3 |
+| [Math](Topics/math/) | 4 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 3 |
 | [String](Topics/string/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
