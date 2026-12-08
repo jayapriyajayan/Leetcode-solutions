@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T14:55:05.368Z",
+  "updatedAt": "2026-12-08T14:58:53.113Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.py",
           "sha": "d2512ff522e36c31c302ab42979af42f08299eaf",
           "lastSyncedAt": "2026-12-07T14:55:05.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "0118-pascals-triangle/",
+      "readmePath": "0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0118-pascals-triangle.py",
+          "path": "0118-pascals-triangle/0118-pascals-triangle.py",
+          "sha": "202ff1bcb82942bc847bde0c4bd7df1a2e16fafc",
+          "lastSyncedAt": "2026-12-08T14:58:53.113Z"
         }
       ]
     },
