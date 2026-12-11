@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:38:14.528Z",
+  "updatedAt": "2026-12-11T17:48:04.279Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.py",
           "sha": "c069a05f46e3f54d81a4d9caf662be5776750153",
           "lastSyncedAt": "2026-12-04T14:52:42.642Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "0303-range-sum-query-immutable/",
+      "readmePath": "0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0303-range-sum-query-immutable.py",
+          "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
+          "sha": "7fe84bd4aa8021d822390a6c5f787b6b3b8ce34a",
+          "lastSyncedAt": "2026-12-11T17:48:04.279Z"
         }
       ]
     }
