@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 24 | 23 | 1 | 0 |
+| 25 | 24 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 6 days | 24 |
+| 4 days | 6 days | 25 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-07 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 92% |
-| Hash Table | 7 | 29% |
-| Sorting | 7 | 29% |
-| Two Pointers | 6 | 25% |
-| Math | 4 | 17% |
-| Binary Search | 3 | 13% |
-| Dynamic Programming | 3 | 13% |
+| Array | 23 | 92% |
+| Hash Table | 7 | 28% |
+| Sorting | 7 | 28% |
+| Two Pointers | 6 | 24% |
+| Math | 4 | 16% |
+| Binary Search | 3 | 12% |
+| Dynamic Programming | 3 | 12% |
 | Bit Manipulation | 2 | 8% |
 | Divide and Conquer | 2 | 8% |
 | Binary Search Tree | 1 | 4% |
@@ -49,13 +49,15 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
@@ -63,6 +65,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 7 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 4 |
+| [Matrix](Topics/matrix/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
