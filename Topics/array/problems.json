@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T13:33:07.170Z",
+  "updatedAt": "2026-12-24T13:54:53.130Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.py",
           "sha": "359bc1e9c159c6ac089af17f8ee5645905b0c438",
           "lastSyncedAt": "2026-12-23T13:33:07.170Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "463",
+      "title": "Island Perimeter",
+      "slug": "island-perimeter",
+      "problemName": "0463-island-perimeter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+      "folderPath": "0463-island-perimeter/",
+      "readmePath": "0463-island-perimeter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0463-island-perimeter.py",
+          "path": "0463-island-perimeter/0463-island-perimeter.py",
+          "sha": "ee3f9c42f8c949fca6122fd2e3611356bcd07d6a",
+          "lastSyncedAt": "2026-12-24T13:54:53.130Z"
         }
       ]
     }
