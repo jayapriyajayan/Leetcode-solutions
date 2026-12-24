@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "breadth-first-search",
+    "name": "Breadth-First Search",
+    "tagId": "22"
+  },
+  "updatedAt": "2026-12-24T13:54:53.130Z",
+  "problems": [
+    {
+      "frontendId": "463",
+      "title": "Island Perimeter",
+      "slug": "island-perimeter",
+      "problemName": "0463-island-perimeter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+      "folderPath": "0463-island-perimeter/",
+      "readmePath": "0463-island-perimeter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0463-island-perimeter.py",
+          "path": "0463-island-perimeter/0463-island-perimeter.py",
+          "sha": "ee3f9c42f8c949fca6122fd2e3611356bcd07d6a",
+          "lastSyncedAt": "2026-12-24T13:54:53.130Z"
+        }
+      ]
+    }
+  ]
+}
