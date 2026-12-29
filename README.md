@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 26 | 25 | 1 | 0 |
+| 27 | 26 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 26 |
+| 2 days | 6 days | 27 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 92% |
-| Hash Table | 7 | 27% |
-| Sorting | 7 | 27% |
-| Two Pointers | 6 | 23% |
+| Array | 25 | 93% |
+| Hash Table | 7 | 26% |
+| Sorting | 7 | 26% |
+| Two Pointers | 6 | 22% |
 | Math | 4 | 15% |
-| Binary Search | 3 | 12% |
-| Dynamic Programming | 3 | 12% |
-| Bit Manipulation | 2 | 8% |
-| Divide and Conquer | 2 | 8% |
+| Binary Search | 3 | 11% |
+| Dynamic Programming | 3 | 11% |
+| Bit Manipulation | 2 | 7% |
+| Divide and Conquer | 2 | 7% |
 | Binary Search Tree | 1 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
+| [Array](Topics/array/) | 25 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -69,6 +69,7 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [String](Topics/string/) | 1 |
