@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-29T13:40:43.417Z",
+  "problems": [
+    {
+      "frontendId": "495",
+      "title": "Teemo Attacking",
+      "slug": "teemo-attacking",
+      "problemName": "0495-teemo-attacking",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/teemo-attacking/",
+      "folderPath": "0495-teemo-attacking/",
+      "readmePath": "0495-teemo-attacking/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0495-teemo-attacking.py",
+          "path": "0495-teemo-attacking/0495-teemo-attacking.py",
+          "sha": "5b09e0a0286c520ae90984d717210aed8c73dbd5",
+          "lastSyncedAt": "2026-12-29T13:40:43.417Z"
+        }
+      ]
+    }
+  ]
+}
